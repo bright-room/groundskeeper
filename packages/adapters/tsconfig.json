@@ -1,7 +1,0 @@
-{
-  "extends": "@groundskeeper/tsconfig/base.json",
-  "compilerOptions": {
-    "lib": ["ES2024", "WebWorker"]
-  },
-  "include": ["src", "test"]
-}
